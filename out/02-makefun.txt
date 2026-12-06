@@ -1,0 +1,5 @@
+total 12
+drwxr-xr-x    2 1001     1001          4096 Dec  6 05:47 .
+drwxr-xr-x    5 1001     1001          4096 Dec  6 06:03 ..
+-rw-r--r--    1 1001     1001            58 Dec  6 05:47 owner.json
+{"wallet":"AVs8TMJcjvgmozor7LTDcWntMZpC2gAUmWFPe3AG61bo"}

@@ -1,0 +1,7 @@
+total 24
+drwxr-xr-x    5 1001     1001          4096 Dec  6 06:03 .
+drwxr-xr-x    4 1001     1001          4096 Dec  6 05:47 ..
+drwxr-xr-x    7 1001     1001          4096 Dec  6 05:47 .git
+drwxr-xr-x    2 1001     1001          4096 Dec  6 05:47 .makefun
+-rw-r--r--    1 1001     1001          1064 Dec  6 05:47 LICENSE
+drwxr-xr-x    2 1001     1001          4096 Dec  6 06:03 out
